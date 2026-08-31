@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>云归</title>
+    <link>https://wsp03.github.io/yungui</link>
+    <description></description>
+    <language>zh-CN</language>
+    <generator>GitPress</generator>
+    <item>
+      <title>你好,世界</title>
+      <link>https://wsp03.github.io/yungui/posts/hello-world/</link>
+      <guid>https://wsp03.github.io/yungui/posts/hello-world/</guid>
+      <pubDate>Mon, 31 Aug 2026 13:37:23 GMT</pubDate>
+      <description>我在 GitPress 上的第一篇文章。</description>
+    </item>
+  </channel>
+</rss>
